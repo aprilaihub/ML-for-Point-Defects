@@ -1,0 +1,3 @@
+-r requirements.txt
+pymatgen==2026.10.24
+matminer==0.10.1

@@ -1,0 +1,6 @@
+outer_fold,selected_model,n_PCs,inner_cv_rmse_eV,best_trial,completed_trials_for_model,features_retained_outer_refit,best_hyperparameters
+0,Extra Trees,8,0.1843917326576839,39,150,113,"{""max_depth"": 32, ""max_features"": 1.0, ""min_samples_leaf"": 1, ""min_samples_split"": 2, ""n_estimators"": 200}"
+1,HistGBM,8,0.21463598896413252,91,150,113,"{""l2_regularization"": 5.257929899928097, ""learning_rate"": 0.09567792251467533, ""max_iter"": 200, ""max_leaf_nodes"": 46, ""min_samples_leaf"": 3}"
+2,Extra Trees,8,0.2085458312968824,73,150,113,"{""max_depth"": 12, ""max_features"": 0.5, ""min_samples_leaf"": 1, ""min_samples_split"": 2, ""n_estimators"": 700}"
+3,Extra Trees,4,0.19571573550286375,140,150,113,"{""max_depth"": 12, ""max_features"": 1.0, ""min_samples_leaf"": 1, ""min_samples_split"": 3, ""n_estimators"": 300}"
+4,Extra Trees,6,0.18700183475547405,122,150,113,"{""max_depth"": 24, ""max_features"": 1.0, ""min_samples_leaf"": 1, ""min_samples_split"": 2, ""n_estimators"": 800}"

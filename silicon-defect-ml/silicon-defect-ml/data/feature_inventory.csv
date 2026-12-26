@@ -1,0 +1,273 @@
+feature,group,supervised_order,hybrid_order,supervised_kept_fold_0,hybrid_kept_fold_0,supervised_kept_fold_1,hybrid_kept_fold_1,supervised_kept_fold_2,hybrid_kept_fold_2,supervised_kept_fold_3,hybrid_kept_fold_3,supervised_kept_fold_4,hybrid_kept_fold_4
+charge,Charge,0,,True,,True,,True,,True,,True,
+MagpieData minimum Number,Magpie,1,14,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum Number,Magpie,2,15,True,True,True,True,True,True,True,True,True,True
+MagpieData range Number,Magpie,3,16,True,True,True,True,True,True,True,True,True,True
+MagpieData mean Number,Magpie,4,17,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev Number,Magpie,5,18,True,True,True,True,True,True,True,True,True,True
+MagpieData mode Number,Magpie,6,19,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum MendeleevNumber,Magpie,7,20,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum MendeleevNumber,Magpie,8,21,True,True,True,True,True,True,True,True,True,True
+MagpieData range MendeleevNumber,Magpie,9,22,True,True,True,True,True,True,True,True,True,True
+MagpieData mean MendeleevNumber,Magpie,10,23,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev MendeleevNumber,Magpie,11,24,True,True,True,True,True,True,True,True,True,True
+MagpieData mode MendeleevNumber,Magpie,12,25,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum AtomicWeight,Magpie,13,26,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum AtomicWeight,Magpie,14,27,True,True,True,True,True,True,True,True,True,True
+MagpieData range AtomicWeight,Magpie,15,28,True,True,True,True,True,True,True,True,True,True
+MagpieData mean AtomicWeight,Magpie,16,29,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev AtomicWeight,Magpie,17,30,True,True,True,True,True,True,True,True,True,True
+MagpieData mode AtomicWeight,Magpie,18,31,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum MeltingT,Magpie,19,32,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum MeltingT,Magpie,20,33,True,True,True,True,True,True,True,True,True,True
+MagpieData range MeltingT,Magpie,21,34,True,True,True,True,True,True,True,True,True,True
+MagpieData mean MeltingT,Magpie,22,35,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev MeltingT,Magpie,23,36,True,True,True,True,True,True,True,True,True,True
+MagpieData mode MeltingT,Magpie,24,37,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum Column,Magpie,25,38,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum Column,Magpie,26,39,True,True,True,True,True,True,True,True,True,True
+MagpieData range Column,Magpie,27,40,True,True,True,True,True,True,True,True,True,True
+MagpieData mean Column,Magpie,28,41,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev Column,Magpie,29,42,True,True,True,True,True,True,True,True,True,True
+MagpieData mode Column,Magpie,30,43,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum Row,Magpie,31,44,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum Row,Magpie,32,45,True,True,True,True,True,True,True,True,True,True
+MagpieData range Row,Magpie,33,46,True,True,True,True,True,True,True,True,True,True
+MagpieData mean Row,Magpie,34,47,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev Row,Magpie,35,48,True,True,True,True,True,True,True,True,True,True
+MagpieData mode Row,Magpie,36,49,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum CovalentRadius,Magpie,37,50,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum CovalentRadius,Magpie,38,51,True,True,True,True,True,True,True,True,True,True
+MagpieData range CovalentRadius,Magpie,39,52,True,True,True,True,True,True,True,True,True,True
+MagpieData mean CovalentRadius,Magpie,40,53,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev CovalentRadius,Magpie,41,54,True,True,True,True,True,True,True,True,True,True
+MagpieData mode CovalentRadius,Magpie,42,55,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum Electronegativity,Magpie,43,56,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum Electronegativity,Magpie,44,57,True,True,True,True,True,True,True,True,True,True
+MagpieData range Electronegativity,Magpie,45,58,True,True,True,True,True,True,True,True,True,True
+MagpieData mean Electronegativity,Magpie,46,59,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev Electronegativity,Magpie,47,60,True,True,True,True,True,True,True,True,True,True
+MagpieData mode Electronegativity,Magpie,48,61,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NsValence,Magpie,49,62,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum NsValence,Magpie,50,63,False,False,False,False,False,False,False,False,False,False
+MagpieData range NsValence,Magpie,51,64,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NsValence,Magpie,52,65,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NsValence,Magpie,53,66,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NsValence,Magpie,54,67,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NpValence,Magpie,55,68,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum NpValence,Magpie,56,69,True,True,True,True,True,True,True,True,True,True
+MagpieData range NpValence,Magpie,57,70,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NpValence,Magpie,58,71,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NpValence,Magpie,59,72,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NpValence,Magpie,60,73,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NdValence,Magpie,61,74,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum NdValence,Magpie,62,75,True,True,True,True,True,True,True,True,True,True
+MagpieData range NdValence,Magpie,63,76,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NdValence,Magpie,64,77,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NdValence,Magpie,65,78,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NdValence,Magpie,66,79,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NfValence,Magpie,67,80,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum NfValence,Magpie,68,81,True,True,True,True,True,True,True,True,True,True
+MagpieData range NfValence,Magpie,69,82,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NfValence,Magpie,70,83,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NfValence,Magpie,71,84,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NfValence,Magpie,72,85,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NValence,Magpie,73,86,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum NValence,Magpie,74,87,True,True,True,True,True,True,True,True,True,True
+MagpieData range NValence,Magpie,75,88,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NValence,Magpie,76,89,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NValence,Magpie,77,90,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NValence,Magpie,78,91,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NsUnfilled,Magpie,79,92,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum NsUnfilled,Magpie,80,93,True,True,True,True,True,True,True,True,True,True
+MagpieData range NsUnfilled,Magpie,81,94,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NsUnfilled,Magpie,82,95,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NsUnfilled,Magpie,83,96,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NsUnfilled,Magpie,84,97,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NpUnfilled,Magpie,85,98,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum NpUnfilled,Magpie,86,99,True,True,True,True,True,True,True,True,True,True
+MagpieData range NpUnfilled,Magpie,87,100,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NpUnfilled,Magpie,88,101,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NpUnfilled,Magpie,89,102,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NpUnfilled,Magpie,90,103,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NdUnfilled,Magpie,91,104,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum NdUnfilled,Magpie,92,105,True,True,True,True,True,True,True,True,True,True
+MagpieData range NdUnfilled,Magpie,93,106,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NdUnfilled,Magpie,94,107,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NdUnfilled,Magpie,95,108,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NdUnfilled,Magpie,96,109,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NfUnfilled,Magpie,97,110,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum NfUnfilled,Magpie,98,111,False,False,False,False,False,False,False,False,False,False
+MagpieData range NfUnfilled,Magpie,99,112,False,False,False,False,False,False,False,False,False,False
+MagpieData mean NfUnfilled,Magpie,100,113,False,False,False,False,False,False,False,False,False,False
+MagpieData avg_dev NfUnfilled,Magpie,101,114,False,False,False,False,False,False,False,False,False,False
+MagpieData mode NfUnfilled,Magpie,102,115,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum NUnfilled,Magpie,103,116,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum NUnfilled,Magpie,104,117,True,True,True,True,True,True,True,True,True,True
+MagpieData range NUnfilled,Magpie,105,118,True,True,True,True,True,True,True,True,True,True
+MagpieData mean NUnfilled,Magpie,106,119,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev NUnfilled,Magpie,107,120,True,True,True,True,True,True,True,True,True,True
+MagpieData mode NUnfilled,Magpie,108,121,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum GSvolume_pa,Magpie,109,122,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum GSvolume_pa,Magpie,110,123,True,True,True,True,True,True,True,True,True,True
+MagpieData range GSvolume_pa,Magpie,111,124,True,True,True,True,True,True,True,True,True,True
+MagpieData mean GSvolume_pa,Magpie,112,125,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev GSvolume_pa,Magpie,113,126,True,True,True,True,True,True,True,True,True,True
+MagpieData mode GSvolume_pa,Magpie,114,127,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum GSbandgap,Magpie,115,128,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum GSbandgap,Magpie,116,129,True,True,True,True,True,True,True,True,True,True
+MagpieData range GSbandgap,Magpie,117,130,True,True,True,True,True,True,True,True,True,True
+MagpieData mean GSbandgap,Magpie,118,131,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev GSbandgap,Magpie,119,132,True,True,True,True,True,True,True,True,True,True
+MagpieData mode GSbandgap,Magpie,120,133,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum GSmagmom,Magpie,121,134,False,False,False,False,False,False,False,False,False,False
+MagpieData maximum GSmagmom,Magpie,122,135,True,True,True,True,True,True,True,True,True,True
+MagpieData range GSmagmom,Magpie,123,136,True,True,True,True,True,True,True,True,True,True
+MagpieData mean GSmagmom,Magpie,124,137,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev GSmagmom,Magpie,125,138,True,True,True,True,True,True,True,True,True,True
+MagpieData mode GSmagmom,Magpie,126,139,False,False,False,False,False,False,False,False,False,False
+MagpieData minimum SpaceGroupNumber,Magpie,127,140,True,True,True,True,True,True,True,True,True,True
+MagpieData maximum SpaceGroupNumber,Magpie,128,141,True,True,True,True,True,True,True,True,True,True
+MagpieData range SpaceGroupNumber,Magpie,129,142,True,True,True,True,True,True,True,True,True,True
+MagpieData mean SpaceGroupNumber,Magpie,130,143,True,True,True,True,True,True,True,True,True,True
+MagpieData avg_dev SpaceGroupNumber,Magpie,131,144,True,True,True,True,True,True,True,True,True,True
+MagpieData mode SpaceGroupNumber,Magpie,132,145,False,False,False,False,False,False,False,False,False,False
+density,Density,133,,True,,True,,True,,True,,True,
+vpa,Density,134,,True,,True,,True,,True,,True,
+packing fraction,Density,135,,True,,True,,True,,True,,True,
+mean wt CN_1,CrystalNN ops,136,,True,,True,,True,,True,,True,
+std_dev wt CN_1,CrystalNN ops,137,,True,,True,,True,,True,,True,
+mean sgl_bd CN_1,CrystalNN ops,138,,True,,True,,True,,True,,True,
+std_dev sgl_bd CN_1,CrystalNN ops,139,,True,,True,,True,,True,,True,
+mean wt CN_2,CrystalNN ops,140,,True,,True,,True,,True,,True,
+std_dev wt CN_2,CrystalNN ops,141,,True,,True,,True,,True,,True,
+mean L-shaped CN_2,CrystalNN ops,142,,True,,True,,True,,True,,True,
+std_dev L-shaped CN_2,CrystalNN ops,143,,True,,True,,True,,True,,True,
+mean water-like CN_2,CrystalNN ops,144,,True,,True,,True,,True,,True,
+std_dev water-like CN_2,CrystalNN ops,145,,True,,True,,True,,True,,True,
+mean bent 120 degrees CN_2,CrystalNN ops,146,,True,,True,,True,,True,,True,
+std_dev bent 120 degrees CN_2,CrystalNN ops,147,,True,,True,,True,,True,,True,
+mean bent 150 degrees CN_2,CrystalNN ops,148,,True,,True,,True,,True,,True,
+std_dev bent 150 degrees CN_2,CrystalNN ops,149,,True,,True,,True,,True,,True,
+mean linear CN_2,CrystalNN ops,150,,True,,True,,True,,True,,True,
+std_dev linear CN_2,CrystalNN ops,151,,True,,True,,True,,True,,True,
+mean wt CN_3,CrystalNN ops,152,,True,,True,,True,,True,,True,
+std_dev wt CN_3,CrystalNN ops,153,,True,,True,,True,,True,,True,
+mean trigonal planar CN_3,CrystalNN ops,154,,True,,True,,True,,True,,True,
+std_dev trigonal planar CN_3,CrystalNN ops,155,,True,,True,,True,,True,,True,
+mean trigonal non-coplanar CN_3,CrystalNN ops,156,,True,,True,,True,,True,,True,
+std_dev trigonal non-coplanar CN_3,CrystalNN ops,157,,True,,True,,True,,True,,True,
+mean T-shaped CN_3,CrystalNN ops,158,,True,,True,,True,,True,,True,
+std_dev T-shaped CN_3,CrystalNN ops,159,,True,,True,,True,,True,,True,
+mean wt CN_4,CrystalNN ops,160,,True,,True,,True,,True,,True,
+std_dev wt CN_4,CrystalNN ops,161,,True,,True,,True,,True,,True,
+mean square co-planar CN_4,CrystalNN ops,162,,True,,True,,True,,True,,True,
+std_dev square co-planar CN_4,CrystalNN ops,163,,True,,True,,True,,True,,True,
+mean tetrahedral CN_4,CrystalNN ops,164,,True,,True,,True,,True,,True,
+std_dev tetrahedral CN_4,CrystalNN ops,165,,True,,True,,True,,True,,True,
+mean rectangular see-saw-like CN_4,CrystalNN ops,166,,True,,True,,True,,True,,True,
+std_dev rectangular see-saw-like CN_4,CrystalNN ops,167,,True,,True,,True,,True,,True,
+mean see-saw-like CN_4,CrystalNN ops,168,,True,,True,,True,,True,,True,
+std_dev see-saw-like CN_4,CrystalNN ops,169,,True,,True,,True,,True,,True,
+mean trigonal pyramidal CN_4,CrystalNN ops,170,,True,,True,,True,,True,,True,
+std_dev trigonal pyramidal CN_4,CrystalNN ops,171,,True,,True,,True,,True,,True,
+mean wt CN_5,CrystalNN ops,172,,True,,True,,True,,True,,True,
+std_dev wt CN_5,CrystalNN ops,173,,True,,True,,True,,True,,True,
+mean pentagonal planar CN_5,CrystalNN ops,174,,True,,True,,True,,True,,True,
+std_dev pentagonal planar CN_5,CrystalNN ops,175,,True,,True,,True,,True,,True,
+mean square pyramidal CN_5,CrystalNN ops,176,,True,,True,,True,,True,,True,
+std_dev square pyramidal CN_5,CrystalNN ops,177,,True,,True,,True,,True,,True,
+mean trigonal bipyramidal CN_5,CrystalNN ops,178,,True,,True,,True,,True,,True,
+std_dev trigonal bipyramidal CN_5,CrystalNN ops,179,,True,,True,,True,,True,,True,
+mean wt CN_6,CrystalNN ops,180,,True,,True,,True,,True,,True,
+std_dev wt CN_6,CrystalNN ops,181,,True,,True,,True,,True,,True,
+mean hexagonal planar CN_6,CrystalNN ops,182,,True,,True,,True,,True,,True,
+std_dev hexagonal planar CN_6,CrystalNN ops,183,,True,,True,,True,,True,,True,
+mean octahedral CN_6,CrystalNN ops,184,,True,,True,,True,,True,,True,
+std_dev octahedral CN_6,CrystalNN ops,185,,True,,True,,True,,True,,True,
+mean pentagonal pyramidal CN_6,CrystalNN ops,186,,True,,True,,True,,True,,True,
+std_dev pentagonal pyramidal CN_6,CrystalNN ops,187,,True,,True,,True,,True,,True,
+mean wt CN_7,CrystalNN ops,188,,True,,True,,True,,True,,True,
+std_dev wt CN_7,CrystalNN ops,189,,True,,True,,True,,True,,True,
+mean hexagonal pyramidal CN_7,CrystalNN ops,190,,True,,True,,True,,True,,True,
+std_dev hexagonal pyramidal CN_7,CrystalNN ops,191,,True,,True,,True,,True,,True,
+mean pentagonal bipyramidal CN_7,CrystalNN ops,192,,True,,True,,True,,True,,True,
+std_dev pentagonal bipyramidal CN_7,CrystalNN ops,193,,True,,True,,True,,True,,True,
+mean wt CN_8,CrystalNN ops,194,,True,,True,,True,,True,,True,
+std_dev wt CN_8,CrystalNN ops,195,,True,,True,,True,,True,,True,
+mean body-centered cubic CN_8,CrystalNN ops,196,,True,,True,,True,,True,,True,
+std_dev body-centered cubic CN_8,CrystalNN ops,197,,True,,True,,True,,True,,True,
+mean hexagonal bipyramidal CN_8,CrystalNN ops,198,,True,,True,,True,,True,,True,
+std_dev hexagonal bipyramidal CN_8,CrystalNN ops,199,,True,,True,,True,,True,,True,
+mean wt CN_9,CrystalNN ops,200,,True,,True,,True,,True,,True,
+std_dev wt CN_9,CrystalNN ops,201,,True,,True,,True,,True,,True,
+mean q2 CN_9,CrystalNN ops,202,,True,,True,,True,,True,,True,
+std_dev q2 CN_9,CrystalNN ops,203,,True,,True,,True,,True,,True,
+mean q4 CN_9,CrystalNN ops,204,,True,,True,,True,,True,,True,
+std_dev q4 CN_9,CrystalNN ops,205,,True,,True,,True,,True,,True,
+mean q6 CN_9,CrystalNN ops,206,,True,,True,,True,,True,,True,
+std_dev q6 CN_9,CrystalNN ops,207,,True,,True,,True,,True,,True,
+mean wt CN_10,CrystalNN ops,208,,True,,True,,True,,True,,True,
+std_dev wt CN_10,CrystalNN ops,209,,True,,True,,True,,True,,True,
+mean q2 CN_10,CrystalNN ops,210,,True,,True,,True,,True,,True,
+std_dev q2 CN_10,CrystalNN ops,211,,True,,True,,True,,True,,True,
+mean q4 CN_10,CrystalNN ops,212,,True,,True,,True,,True,,True,
+std_dev q4 CN_10,CrystalNN ops,213,,True,,True,,True,,True,,True,
+mean q6 CN_10,CrystalNN ops,214,,True,,True,,True,,True,,True,
+std_dev q6 CN_10,CrystalNN ops,215,,True,,True,,True,,True,,True,
+mean wt CN_11,CrystalNN ops,216,,True,,True,,True,,True,,True,
+std_dev wt CN_11,CrystalNN ops,217,,True,,True,,True,,True,,True,
+mean q2 CN_11,CrystalNN ops,218,,False,,False,,False,,False,,False,
+std_dev q2 CN_11,CrystalNN ops,219,,True,,True,,True,,True,,True,
+mean q4 CN_11,CrystalNN ops,220,,False,,False,,False,,False,,False,
+std_dev q4 CN_11,CrystalNN ops,221,,True,,True,,True,,True,,True,
+mean q6 CN_11,CrystalNN ops,222,,False,,False,,False,,False,,False,
+std_dev q6 CN_11,CrystalNN ops,223,,True,,True,,True,,True,,True,
+mean wt CN_12,CrystalNN ops,224,,True,,True,,True,,True,,True,
+std_dev wt CN_12,CrystalNN ops,225,,True,,True,,True,,True,,True,
+mean cuboctahedral CN_12,CrystalNN ops,226,,True,,True,,True,,True,,False,
+std_dev cuboctahedral CN_12,CrystalNN ops,227,,True,,True,,True,,True,,True,
+mean q2 CN_12,CrystalNN ops,228,,False,,False,,False,,False,,False,
+std_dev q2 CN_12,CrystalNN ops,229,,True,,True,,True,,True,,True,
+mean q4 CN_12,CrystalNN ops,230,,True,,True,,True,,True,,False,
+std_dev q4 CN_12,CrystalNN ops,231,,True,,True,,True,,True,,True,
+mean q6 CN_12,CrystalNN ops,232,,True,,True,,True,,True,,False,
+std_dev q6 CN_12,CrystalNN ops,233,,True,,True,,True,,True,,True,
+mean wt CN_13,CrystalNN ops,234,,True,,True,,True,,True,,False,
+std_dev wt CN_13,CrystalNN ops,235,,True,,True,,True,,True,,False,
+mean wt CN_14,CrystalNN ops,236,,False,,True,,True,,True,,True,
+std_dev wt CN_14,CrystalNN ops,237,,True,,True,,True,,True,,True,
+mean wt CN_15,CrystalNN ops,238,,False,,False,,False,,False,,False,
+std_dev wt CN_15,CrystalNN ops,239,,False,,False,,False,,False,,False,
+mean wt CN_16,CrystalNN ops,240,,True,,True,,True,,True,,True,
+std_dev wt CN_16,CrystalNN ops,241,,True,,True,,True,,True,,True,
+mean wt CN_17,CrystalNN ops,242,,False,,False,,False,,False,,False,
+std_dev wt CN_17,CrystalNN ops,243,,False,,False,,False,,False,,False,
+mean wt CN_18,CrystalNN ops,244,,False,,False,,False,,False,,False,
+std_dev wt CN_18,CrystalNN ops,245,,False,,False,,False,,False,,False,
+mean wt CN_19,CrystalNN ops,246,,False,,False,,False,,False,,False,
+std_dev wt CN_19,CrystalNN ops,247,,False,,False,,False,,False,,False,
+mean wt CN_20,CrystalNN ops,248,,False,,False,,False,,False,,False,
+std_dev wt CN_20,CrystalNN ops,249,,False,,False,,False,,False,,False,
+mean wt CN_21,CrystalNN ops,250,,False,,False,,False,,False,,False,
+std_dev wt CN_21,CrystalNN ops,251,,False,,False,,False,,False,,False,
+mean wt CN_22,CrystalNN ops,252,,False,,False,,False,,False,,False,
+std_dev wt CN_22,CrystalNN ops,253,,False,,False,,False,,False,,False,
+mean wt CN_23,CrystalNN ops,254,,False,,False,,False,,False,,False,
+std_dev wt CN_23,CrystalNN ops,255,,False,,False,,False,,False,,False,
+mean wt CN_24,CrystalNN ops,256,,False,,False,,False,,False,,False,
+std_dev wt CN_24,CrystalNN ops,257,,False,,False,,False,,False,,False,
+dopant_Z,Dopant,258,0,True,True,True,True,True,True,True,True,True,True
+dopant_row,Dopant,259,1,True,True,True,True,True,True,True,True,True,True
+dopant_group,Dopant,260,2,True,True,True,True,True,True,True,True,True,True
+dopant_mass,Dopant,261,3,True,True,True,True,True,True,True,True,True,True
+dopant_electronegativity,Dopant,262,4,True,True,True,True,True,True,True,True,True,True
+dopant_valence_s,Dopant,263,5,True,True,True,True,True,True,True,True,True,True
+dopant_valence_p,Dopant,264,6,True,True,True,True,True,True,True,True,True,True
+dopant_valence_d,Dopant,265,7,True,True,True,True,True,True,True,True,True,True
+dopant_n_valence,Dopant,266,8,True,True,True,True,True,True,True,True,True,True
+dopant_max_oxidation,Dopant,267,9,True,True,True,True,True,True,True,True,True,True
+dopant_min_oxidation,Dopant,268,10,True,True,True,True,True,True,True,True,True,True
+is_substitution,Geometry,269,11,True,True,True,True,True,True,True,True,True,True
+is_hexagonal,Geometry,270,12,True,True,True,True,True,True,True,True,True,True
+is_tetrahedral,Geometry,271,13,True,True,True,True,True,True,True,True,True,True

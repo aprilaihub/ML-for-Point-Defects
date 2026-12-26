@@ -1,0 +1,6 @@
+-r requirements.txt
+optuna==5.1.0
+joblib==1.5.3
+lightgbm==4.7.0
+xgboost-cpu==3.5.0 ; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.5.0 ; sys_platform != "linux" or platform_machine != "x86_64"

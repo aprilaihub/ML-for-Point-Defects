@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying study and the original data sources listed in the README."
+title: "Accelerating prediction of extrinsic point defect energetics in silicon using machine learning"
+type: software
+authors:
+  - family-names: Stead
+    given-names: Dominic J.
+  - family-names: Bhat
+    given-names: Zarak
+  - family-names: Rowlinson
+    given-names: Ben D.
+  - family-names: Prodromakis
+    given-names: Themis
+keywords:
+  - silicon
+  - point defects
+  - charge transition levels
+  - materials informatics
+  - machine learning
